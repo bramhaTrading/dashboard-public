@@ -1,13 +1,13 @@
 {
   "top_sector": "Financial Services",
-  "top_sector_pct": 0.192,
-  "top3_share": 0.5021,
+  "top_sector_pct": 0.1913,
+  "top3_share": 0.5002,
   "sectors_held": 12,
   "gics_total": 11,
-  "hhi": 0.1276,
+  "hhi": 0.1272,
   "top_position": {
     "symbol": "KMI",
-    "pct_of_book": 0.0389
+    "pct_of_book": 0.0387
   },
   "missing_sectors": []
 }

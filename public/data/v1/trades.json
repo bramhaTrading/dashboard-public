@@ -1,5 +1,19 @@
 [
   {
+    "id": "t344",
+    "symbol": "TSCO",
+    "action": "BUY",
+    "entry_date": "2026-12-03",
+    "entry_price": 37.87,
+    "exit_date": null,
+    "exit_price": null,
+    "size_usd": 11432.0,
+    "pnl_usd": null,
+    "pnl_pct": null,
+    "exit_reason": null,
+    "regime": "mid_vol"
+  },
+  {
     "id": "t343",
     "symbol": "DIS",
     "action": "BUY",
